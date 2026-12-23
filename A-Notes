@@ -1,0 +1,16 @@
+1. Project Information
+Quiz Management System
+Completed Project
+Project Description
+
+Quiz Management System is a web-based application developed to conduct online quizzes. It provides separate functionalities for Admin and Students. Admin can manage subjects, quizzes, questions and results, while students can register, log in, attempt quizzes and view their scores.
+
+Technology Stack
+Component	   Technology
+Frontend - HTML5, CSS3, JavaScript
+Backend	- Core PHP
+Database - MySQL
+Local Server - XAMPP (Apache)
+Database Management	- phpMyAdmin
+Code Editor	- Visual Studio Code
+Database Connection	- PHP MySQLi
